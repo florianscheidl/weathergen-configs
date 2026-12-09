@@ -1,4 +1,4 @@
-streams_directory: "../weathergen-configs/streams/era5_o1280_georing_avhrr_synop_highres/"
+streams_directory: "./weathergen-configs/streams/era5_o1280_georing_avhrr_synop_highres/"
 
 encoder_spatial_parallel_size: 8
 spatial_local_physical_loss: True

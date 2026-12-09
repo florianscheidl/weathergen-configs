@@ -74,7 +74,7 @@ freeze_modules: ""
 norm_type: LayerNorm
 qk_norm_type: RMSNorm
 zarr_store: zip
-streams_directory: ../weathergen-configs/streams/gjl6a0kb_reproduction_n320_new_channels_iasi_channels/
+streams_directory: ./weathergen-configs/streams/gjl6a0kb_reproduction_n320_new_channels_iasi_channels/
 streams: ???
 general:
   istep: 0
